@@ -1,7 +1,7 @@
 {
 	"type": "GenericCrafter",
 	"name": "Water Freezer",
-	"description": "Lowers the temperature to minus degrees to freeze water and make ice cubes.",
+	"description": "Freezes water into ice, which can be used as ammo.",
 	"size": 2,
 	"health": 250,
 	"hasPower": true,

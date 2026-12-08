@@ -1,7 +1,7 @@
 {
 	"type": "SolarGenerator",
 	"name": "Potent Solar Module",
-	"description": "WIP",
+	"description": "A compact 2x2 solar module. Produces more power per tile than the solar panel.",
 	"category": "power",
 	"powerProduction": 0.6,
 	"health": 200,

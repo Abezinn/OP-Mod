@@ -1,7 +1,7 @@
 {
 	"type": "GenericCrafter",
 	"name": "Ruby Blender",
-	"description": "WIP",
+	"description": "Melts ruby into liquid ruby.",
 	"category": "crafting",
 	"size": 2,
 	"health": 350,

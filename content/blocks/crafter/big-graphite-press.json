@@ -1,14 +1,14 @@
 {
 	"type": "GenericCrafter",
 	"name": "Big Graphite Press",
-	"description": "I know there is already the multi-press, but these don't use water!",
+	"description": "Presses coal into graphite without power or water. A larger alternative to the multi-press.",
 	"size": 3,
 	"health": 280,
 	"hasItems": true,
 	"itemCapacity": 15,
 	"craftTime": 90,
 	"updateEffect": "coalSmeltsmoke",
-	"requirements": ["copper/60", "lead/50", "graphite/25"],
+	"requirements": ["copper/110", "lead/60", "graphite/30"],
 	"consumes": {
 		"items": {
 			"items": ["coal/5"]

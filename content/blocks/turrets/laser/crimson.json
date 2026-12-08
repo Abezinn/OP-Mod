@@ -1,7 +1,7 @@
 {
 	"type": "LaserTurret",
-	"name": "RL Turret",
-	"description": "WIP",
+	"name": "Crimson",
+	"description": "Fires a sustained ruby laser at ground targets. Requires power and liquid ruby.",
 	"category": "turret",
 	"research": {
 		"parent": "death",
@@ -10,7 +10,7 @@
 	"targetAir": false,
 	"hasPower": true,
 	"hasLiquids": true,
-	"liquidCapacity": 0.5,
+	"liquidCapacity": 60,
 	"targetGround": true,
 	"health": 2000,
 	"size": 4,
@@ -18,7 +18,7 @@
 	"shootDuration": 230,
 	"recoil": 4,
 	"rotateSpeed": 4,
-	"reload": 40,
+	"reload": 60,
 	"shootSound": "shootMeltdown",
 	"loopSound": "loopSmelter",
 	"consumes": {

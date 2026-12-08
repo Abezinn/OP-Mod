@@ -1,8 +1,8 @@
 {
 	"type": "itemTurret",
 	"inaccuracy": 2,
-	"name": "Death",
-	"description": "WIP",
+	"name": "Reaper",
+	"description": "A compact turret that fires fast rounds at air and ground targets.",
 	"targetAir": true,
 	"targetGround": true,
 	"category": "turret",
@@ -11,10 +11,10 @@
 		"objectives": ["scatter"]
 	},
 	"health": 320,
-	"reload": 20,
+	"reload": 15,
 	"size": 1,
 	"range": 190,
-	"rotateSpeed": 7,
+	"rotateSpeed": 16,
 	"ammoPerShot": 1,
 	"maxAmmo": 30,
 	"outlineRadius": 3,

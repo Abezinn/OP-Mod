@@ -1,7 +1,7 @@
 {
 	"type": "drill",
 	"name": "Micro Drill",
-	"description": "A small version of mechanical drill.",
+	"description": "A smaller version of mechanical drill. Cannot be boosted with liquids.",
 	"health": 40,
 	"drawMineItem": false,
 	"hasLiquids": false,
@@ -9,7 +9,7 @@
 	"rotateSpeed": 1,
 	"size": 1,
 	"tier": 2,
-	"drillTime": 300,
+	"drillTime": 600,
 	"category": "production",
 	"requirements": ["copper/4"],
 	"research": {

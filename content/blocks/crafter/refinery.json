@@ -1,7 +1,7 @@
 {
 	"type": "separator",
 	"name": "Refinery",
-	"description": "Refines Scrap on heat liquid to make Silicon and Titanium.",
+	"description": "Processes scrap and slag into silicon, titanium, lead and copper.",
 	"health": 260,
 	"size": 2,
 	"hasItems": true,
