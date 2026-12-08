@@ -15,6 +15,7 @@
 	"drillEffect": "mineHuge",
 	"category": "production",
 	"requirements": ["copper/60", "graphite/50", "titanium/45", "silicon/35", "ruby/25"],
+	"liquidBoostIntensity": 1.7,
 	"consumes": {
 		"power": 2.2,
 		"liquid": {
