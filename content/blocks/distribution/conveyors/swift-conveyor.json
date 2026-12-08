@@ -6,7 +6,7 @@
 	"requirements": ["copper/2", "lead/2", "titanium/2"],
 	"category": "distribution",
 	"speed": 0.095,
-	"displayedSpeed": 14.25,
+	"displayedSpeed": 12.5,
 	"research": {
 		"parent": "braced-conveyor",
 		"objectives": [

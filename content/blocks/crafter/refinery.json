@@ -1,0 +1,30 @@
+{
+	"type": "separator",
+	"name": "Refinery",
+	"description": "Refines Scrap on heat liquid to make Silicon and Titanium.",
+	"health": 260,
+	"size": 2,
+	"hasItems": true,
+	"hasLiquids": true,
+	"buildCostMultiplier": 0.45,
+	"hasPower": true,
+	"craftTime": 45,
+	"liquidCapacity": 112,
+	"itemCapacity": 15,
+	"requirements": ["copper/120", "lead/80", "titanium/50"],
+	"consumes": {
+		"power": 1.3,
+		"items": {
+			"items": ["scrap/2"]
+		},
+		"liquids": {
+			"liquids": ["slag/0.1"]
+		}
+	},
+	"results": ["titanium/5", "silicon/5", "lead/4", "copper/5"],
+	"category": "crafting",
+	"research": {
+		"block": "separator",
+		"parent": "melter"
+	}
+}

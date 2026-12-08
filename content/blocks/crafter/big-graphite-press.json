@@ -6,27 +6,12 @@
 	"health": 280,
 	"hasItems": true,
 	"itemCapacity": 15,
-	"craftTime": 58,
-	"buildCostMultiplier": 0.45,
+	"craftTime": 90,
 	"updateEffect": "coalSmeltsmoke",
-	"requirements": [
-		{
-			"item": "copper",
-			"amount": 130
-		},
-		{
-			"item": "lead",
-			"amount": 60
-		}
-	],
+	"requirements": ["copper/60", "lead/50", "graphite/25"],
 	"consumes": {
 		"items": {
-			"items": [
-				{
-					"item": "coal",
-					"amount": 2
-				}
-			]
+			"items": ["coal/5"]
 		}
 	},
 	"category": "crafting",
@@ -34,8 +19,5 @@
 		"block": "kiln",
 		"parent": "graphite-press"
 	},
-	"outputItem": {
-		"item": "graphite",
-		"amount": 4
-	}
+	"outputItems": ["graphite/3"]
 }

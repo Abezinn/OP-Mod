@@ -3,7 +3,6 @@
 	"inaccuracy": 2,
 	"name": "Death",
 	"description": "WIP",
-	"buildCostMultiplier": 0.4,
 	"targetAir": true,
 	"targetGround": true,
 	"category": "turret",
@@ -11,10 +10,10 @@
 		"parent": "duo",
 		"objectives": ["scatter"]
 	},
-	"health": 500,
-	"reload": 12,
+	"health": 320,
+	"reload": 20,
 	"size": 1,
-	"range": 240,
+	"range": 190,
 	"rotateSpeed": 7,
 	"ammoPerShot": 1,
 	"maxAmmo": 30,
@@ -24,26 +23,26 @@
 			"damage": 11,
 			"speed": 16,
 			"pierce": true,
-			"lifetime": 15,
+			"lifetime": 12,
 			"ammoMultiplier": 3
 		},
 		"coal": {
 			"damage": 12.5,
 			"status": "burning",
 			"speed": 16,
-			"lifetime": 15,
+			"lifetime": 12,
 			"ammoMultiplier": 2
 		},
 		"scrap": {
 			"damage": 8.2,
-			"lifetime": 15,
+			"lifetime": 12,
 			"speed": 16
 		},
 		"sand": {
 			"damage": 5.3,
 			"status": "sapped",
 			"speed": 16,
-			"lifetime": 15,
+			"lifetime": 12,
 			"ammoMultiplier": 5,
 			"reloadMultiplier": 0.75
 		},
@@ -51,7 +50,7 @@
 			"damage": 9.6,
 			"status": "freeze",
 			"speed": 16,
-			"lifetime": 15,
+			"lifetime": 12,
 			"ammoMultiplier": 1,
 			"reloadMultiplier": 0.3
 		},
@@ -59,18 +58,9 @@
 			"damage": 15.3,
 			"status": "freeze",
 			"speed": 16,
-			"lifetime": 15,
+			"lifetime": 12,
 			"ammoMultiplier": 4
 		}
 	},
-	"requirements": [
-		{
-			"item": "lead",
-			"amount": 20
-		},
-		{
-			"item": "copper",
-			"amount": 50
-		}
-	]
+	"requirements": ["lead/20", "copper/50"]
 }

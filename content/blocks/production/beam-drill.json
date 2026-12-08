@@ -18,9 +18,8 @@
 	"liquidBoostIntensity": 1.7,
 	"consumes": {
 		"power": 2.2,
-		"liquid": {
-			"liquid": "water",
-			"amount": 0.095,
+		"liquids": {
+			"liquids": ["water/0.095"],
 			"booster": true,
 			"optional": true
 		}

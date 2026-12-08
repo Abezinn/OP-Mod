@@ -1,62 +1,35 @@
 {
-  "type": "GenericCrafter",
-  "name": "Big Kiln",
-  "description": "It's a kiln, but bigger. Uses water to cool faster, producing more metaglass.",
-  "size": 3,
-  "health": 320,
-  "hasPower": true,
-  "itemCapacity": 15,
-  "liquidCapacity": 120,
-  "buildCostMultiplier": 0.33,
-  "craftTime": 52,
-  "updateEffect": "smokeCloud",
-  "updateEffectChance": 0.021,
-  "requirements": [
-    {
-      "item": "copper",
-      "amount": 120
-    },
-    {
-      "item": "lead",
-      "amount": 60
-    },
-    {
-      "item": "graphite",
-      "amount": 60
-    }
-  ],
-  "consumes": {
-    "power": 1.33,
-    "items": {
-      "items": [
-        {
-          "item": "lead",
-          "amount": 1
-        },
-        {
-          "item": "sand",
-          "amount": 2
-        }
-      ]
-    },
-    "liquid": {
-      "liquid": "water",
-      "amount": 0.2
-    }
-  },
-  "category": "crafting",
-  "research": "kiln",
-  "outputItem": {
-    "item": "metaglass",
-    "amount": 3
-  },
-  "drawer": [
-    {
-      "type": "DrawDefault"
-    },
-    {
-      "type": "DrawFlame",
-      "flameColor": "#ffcf99"
-    }
-  ]
+	"type": "GenericCrafter",
+	"name": "Big Kiln",
+	"description": "It's a kiln, but bigger. Uses water to cool faster, producing more metaglass.",
+	"size": 3,
+	"health": 320,
+	"hasPower": true,
+	"itemCapacity": 15,
+	"liquidCapacity": 120,
+	"craftTime": 67,
+	"updateEffect": "smokeCloud",
+	"updateEffectChance": 0.021,
+	"requirements": ["copper/60", "lead/50", "metaglass/25"],
+	"consumes": {
+		"power": 1.35,
+		"items": {
+			"items": ["lead/4", "sand/4"]
+		},
+		"liquids": {
+			"liquids": ["water/0.2"]
+		}
+	},
+	"category": "crafting",
+	"research": "kiln",
+	"outputItems": ["metaglass/5"],
+	"drawer": [
+		{
+			"type": "DrawDefault"
+		},
+		{
+			"type": "DrawFlame",
+			"flameColor": "#ffcf99"
+		}
+	]
 }

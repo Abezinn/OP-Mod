@@ -2,10 +2,10 @@
 	"type": "Conduit",
 	"category": "liquid",
 	"name": "Swift Conduit",
-	"description": "Moves liquid faster and stores more than pulse conduit.",
+	"description": "High-pressure conduit with increased liquid capacity.",
 	"leaks": false,
 	"health": 135,
-	"liquidCapacity": 24,
+	"liquidCapacity": 80,
 	"placeableLiquid": true,
 	"liquidPressure": 1.25,
 	"requirements": ["metaglass/2", "titanium/1", "silicon/1"],
@@ -18,4 +18,4 @@
 			}
 		]
 	}
-}	
+}

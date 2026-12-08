@@ -1,14 +1,14 @@
 {
-  "type": "SolarGenerator",
-  "name": "Potent Solar Module",
-  "description": "WIP",
-  "category": "power",
-  "powerProduction": 2,
-  "health": 200,
-  "size": 2,
-  "research": {
-    "parent": "combustion-generator",
-    "objectives": ["solar-panel"]
-  },
-  "requirements": ["lead/15", "silicon/40"]
+	"type": "SolarGenerator",
+	"name": "Potent Solar Module",
+	"description": "WIP",
+	"category": "power",
+	"powerProduction": 0.6,
+	"health": 200,
+	"size": 2,
+	"research": {
+		"parent": "combustion-generator",
+		"objectives": ["solar-panel"]
+	},
+	"requirements": ["lead/35", "silicon/45"]
 }

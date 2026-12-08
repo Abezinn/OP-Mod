@@ -1,42 +1,21 @@
 {
-  "type": "GenericCrafter",
-  "name": "Water Freezer",
-  "description": "Lowers the temperature to minus degrees to freeze water and make ice cubes.",
-  "size": 2,
-  "health": 250,
-  "hasPower": true,
-  "itemCapacity": 8,
-  "liquidCapacity": 140,
-  "craftTime": 157,
-  "requirements": [
-    {
-      "item": "lead",
-      "amount": 50
-    },
-    {
-      "item": "graphite",
-      "amount": 35
-    },
-    {
-      "item": "copper",
-      "amount": 40
-    },
-    {
-      "item": "metaglass",
-      "amount": 30
-    }
-  ],
-  "consumes": {
-    "power": 3.5,
-    "liquid": {
-      "liquid": "water",
-      "amount": 0.6
-    }
-  },
-  "category": "crafting",
-  "research": "cryofluid-mixer",
-  "outputItem": {
-    "item": "ice",
-    "amount": "4"
-  }
+	"type": "GenericCrafter",
+	"name": "Water Freezer",
+	"description": "Lowers the temperature to minus degrees to freeze water and make ice cubes.",
+	"size": 2,
+	"health": 250,
+	"hasPower": true,
+	"itemCapacity": 8,
+	"liquidCapacity": 140,
+	"craftTime": 120,
+	"requirements": ["lead/50", "graphite/35", "copper/40", "metaglass/30"],
+	"consumes": {
+		"power": 1,
+		"liquids": {
+			"liquids": ["water/0.2"]
+		}
+	},
+	"category": "crafting",
+	"research": "cryofluid-mixer",
+	"outputItems": ["ice/2"]
 }

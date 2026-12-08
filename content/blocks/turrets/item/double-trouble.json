@@ -3,15 +3,14 @@
 	"inaccuracy": 6,
 	"name": "Double Trouble",
 	"description": "WIP",
-	"buildCostMultiplier": 0.3,
 	"targetAir": true,
 	"targetGround": true,
 	"category": "turret",
 	"outlineRadius": 3,
 	"health": 950,
-	"reload": 30,
+	"reload": 38,
 	"size": 2,
-	"range": 320,
+	"range": 250,
 	"rotateSpeed": 3,
 	"maxAmmo": 35,
 	"shootSound": "shootMissileSmall",
@@ -70,24 +69,7 @@
 			"recoil": 4
 		}
 	},
-	"requirements": [
-		{
-			"item": "graphite",
-			"amount": 125
-		},
-		{
-			"item": "copper",
-			"amount": 60
-		},
-		{
-			"item": "lead",
-			"amount": 200
-		},
-		{
-			"item": "silicon",
-			"amount": 300
-		}
-	],
+	"requirements": ["graphite/90", "copper/90", "titanium/50", "silicon/150"],
 	"research": {
 		"parent": "death",
 		"objectives": ["pyratite", "scorch"]
