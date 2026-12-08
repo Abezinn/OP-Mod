@@ -20,4 +20,4 @@ This mod contains:
 ### Changelog
 
 Actual version: **1.2.8**
-See that shit [here](Changelog.md)
+See that [here](Changelog.md)
