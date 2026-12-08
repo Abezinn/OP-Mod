@@ -1,0 +1,20 @@
+{
+	"type": "StackConveyor",
+	"name": "Batch Conveyor",
+	"description": "Batches items into compact stacks.",
+	"health": 150,
+	"category": "distribution",
+	"speed": 0.06,
+	"hasItems": true,
+	"itemCapacity": 6,
+	"requirements": ["titanium/2", "silicon/1", "graphite/1"],
+	"research": {
+		"parent": "titanium-conveyor",
+		"objectives": [
+			{
+				"type": "Research",
+				"content": "swift-conveyor"
+			}
+		]
+	}
+}

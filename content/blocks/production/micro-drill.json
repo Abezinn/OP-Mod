@@ -1,0 +1,28 @@
+{
+	"type": "drill",
+	"name": "Micro Drill",
+	"description": "A small version of mechanical drill.",
+	"health": 40,
+	"drawMineItem": false,
+	"hasLiquids": false,
+	"liquidBoostIntensity": 1,
+	"rotateSpeed": 1,
+	"size": 1,
+	"tier": 2,
+	"drillTime": 300,
+	"category": "production",
+	"requirements": ["copper/4"],
+	"research": {
+		"parent": "mechanical-drill",
+		"objectives": [
+			{
+				"type": "Research",
+				"content": "mechanical-drill"
+			},
+			{
+				"type": "SectorComplete",
+				"preset": "frozenForest"
+			}
+		]
+	}
+}

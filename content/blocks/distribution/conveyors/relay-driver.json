@@ -1,0 +1,27 @@
+{
+	"type": "MassDriver",
+	"name": "Relay Driver",
+	"health": 150,
+	"description": "Launches small batches of items across short distances.",
+	"itemCapacity": 50,
+	"reload": 180,
+	"shake": 0.5,
+	"knockback": 1,
+	"range": 180,
+	"bulletLifetime": 240,
+	"size": 1,
+	"consumes": {
+		"power": 0.8
+	},
+	"requirements": ["titanium/45", "silicon/75", "lead/80"],
+	"category": "distribution",
+	"research": {
+		"parent": "extended-bridge-conveyor",
+		"objectives": [
+			{
+				"type": "SectorComplete",
+				"preset": "windsweptIslands"
+			}
+		]
+	}
+}

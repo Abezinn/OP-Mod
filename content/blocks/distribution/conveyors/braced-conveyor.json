@@ -1,0 +1,23 @@
+{
+	"type": "Conveyor",
+	"name": "Braced Conveyor",
+	"description": "A lead-reinforced conveyor belt capable of moving items faster than basic copper belts.",
+	"health": 60,
+	"requirements": ["copper/2", "lead/1"],
+	"category": "distribution",
+	"speed": 0.05,
+	"displayedSpeed": 7.5,
+	"research": {
+		"parent": "conveyor",
+		"objectives": [
+			{
+				"type": "Research",
+				"content": "conveyor"
+			},
+			{
+				"type": "SectorComplete",
+				"preset": "frozenForest"
+			}
+		]
+	}
+}

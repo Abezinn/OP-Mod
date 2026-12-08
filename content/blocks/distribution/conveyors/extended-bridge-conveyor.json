@@ -1,0 +1,20 @@
+{
+	"type": "ItemBridge",
+	"name": "Extended Bridge Conveyor",
+	"description": "Transports items across medium gaps with a bigger range than the bridge conveyor.",
+	"hasPower": false,
+	"transportTime": 5,
+	"health": 50,
+	"requirements": ["titanium/5", "lead/3", "silicon/2"],
+	"category": "distribution",
+	"range": 8,
+	"research": {
+		"parent": "bridge-conveyor",
+		"objectives": [
+			{
+				"type": "Research",
+				"content": "swift-conveyor"
+			}
+		]
+	}
+}

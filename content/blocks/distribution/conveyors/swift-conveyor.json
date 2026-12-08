@@ -1,0 +1,19 @@
+{
+	"type": "Conveyor",
+	"name": "Swift Conveyor",
+	"description": "An upgraded titanium belt engineered for higher throughput across main production lines.",
+	"health": 80,
+	"requirements": ["copper/2", "lead/2", "titanium/2"],
+	"category": "distribution",
+	"speed": 0.095,
+	"displayedSpeed": 14.25,
+	"research": {
+		"parent": "braced-conveyor",
+		"objectives": [
+			{
+				"type": "Research",
+				"content": "titanium-conveyor"
+			}
+		]
+	}
+}

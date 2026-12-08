@@ -1,44 +1,36 @@
 {
-  "type": "drill",
-  "name": "Beam Drill",
-  "description": "A laser drill better than of the vanilla.",
-  "drawMineItem": true,
-  "liquidBoostIntensity": 1.75,
-  "rotateSpeed": 6,
-  "size": 3,
-  "tier": 4,
-  "itemCapacity": 15,
-  "liquidCapacity": 45,
-  "drillTime": 22,
-  "hardnessDrillMultiplier": 6,
-  "updateEffect": "smokeCloud",
-  "drillEffect": "mineHuge",
-  "category": "production",
-  "requirements": [
-    {
-      "item": "copper",
-      "amount": 15
-    },
-    {
-      "item": "lead",
-      "amount": 20
-    },
-    {
-      "item": "ruby",
-      "amount": 25
-    }
-  ],
-  "consumes": {
-    "power": 1.4,
-    "liquid": {
-      "liquid": "water",
-      "amount": 0.15,
-      "optional": true,
-      "booster": true
-    }
-  },
-  "research": {
-    "parent": "laser-drill",
-    "objectives": ["ruby", "laser-drill"]
-  }
+	"type": "drill",
+	"name": "Beam Drill",
+	"description": "Projects a ruby-focused energy beam to extract ores faster than standard laser drills.",
+	"drawMineItem": true,
+	"health": 430,
+	"rotateSpeed": 4,
+	"size": 3,
+	"tier": 4,
+	"itemCapacity": 15,
+	"liquidCapacity": 64,
+	"warmupSpeed": 0.05,
+	"drillTime": 170,
+	"updateEffect": "smokeCloud",
+	"drillEffect": "mineHuge",
+	"category": "production",
+	"requirements": ["copper/60", "graphite/50", "titanium/45", "silicon/35", "ruby/25"],
+	"consumes": {
+		"power": 2.2,
+		"liquid": {
+			"liquid": "water",
+			"amount": 0.095,
+			"booster": true,
+			"optional": true
+		}
+	},
+	"research": {
+		"parent": "laser-drill",
+		"objectives": [
+			{
+				"type": "Research",
+				"content": "laser-drill"
+			}
+		]
+	}
 }

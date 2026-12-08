@@ -1,8 +1,10 @@
 {
-  "name": "Ruby",
-  "description": "WIP",
-  "color": "#9b111e",
-  "cost": 1.2,
-  "hardness": 3,
-  "research": "titanium"
+	"name": "Ruby",
+	"description": "WIP",
+	"color": "#9b111e",
+	"cost": 1.2,
+	"hardness": 4,
+	"research": {
+		"parent": "titanium"
+	}
 }

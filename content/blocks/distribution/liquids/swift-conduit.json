@@ -1,0 +1,21 @@
+{
+	"type": "Conduit",
+	"category": "liquid",
+	"name": "Swift Conduit",
+	"description": "Moves liquid faster and stores more than pulse conduit.",
+	"leaks": false,
+	"health": 135,
+	"liquidCapacity": 24,
+	"placeableLiquid": true,
+	"liquidPressure": 1.25,
+	"requirements": ["metaglass/2", "titanium/1", "silicon/1"],
+	"research": {
+		"parent": "pulse-conduit",
+		"objectives": [
+			{
+				"type": "Research",
+				"content": "pulse-conduit"
+			}
+		]
+	}
+}	

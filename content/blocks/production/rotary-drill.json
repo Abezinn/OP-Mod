@@ -1,0 +1,40 @@
+{
+	"type": "drill",
+	"name": "Rotary Drill",
+	"description": "An electrically driven rotary drill that outperforms pneumatic models.",
+	"health": 220,
+	"drawMineItem": true,
+	"rotateSpeed": 2.75,
+	"size": 2,
+	"tier": 3,
+	"liquidCapacity": 30,
+	"drillTime": 220,
+	"category": "production",
+	"requirements": ["copper/30", "lead/15", "graphite/10"],
+	"consumes": {
+		"power": 0.4,
+		"liquid": {
+			"liquid": "water",
+			"amount": 0.065,
+			"booster": true,
+			"optional": true
+		}
+	},
+	"research": {
+		"parent": "pneumatic-drill",
+		"objectives": [
+			{
+				"type": "Research",
+				"content": "pneumatic-drill"
+			},
+			{
+				"type": "Research",
+				"content": "graphite"
+			},
+			{
+				"type": "SectorComplete",
+				"preset": "crateredBattleground"
+			}
+		]
+	}
+}
