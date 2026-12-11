@@ -11,9 +11,9 @@
 		"objectives": ["scatter"]
 	},
 	"health": 320,
-	"reload": 15,
+	"reload": 19,
 	"size": 1,
-	"range": 190,
+	"range": 220,
 	"rotateSpeed": 16,
 	"ammoPerShot": 1,
 	"maxAmmo": 30,

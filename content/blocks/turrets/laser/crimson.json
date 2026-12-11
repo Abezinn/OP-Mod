@@ -18,7 +18,7 @@
 	"shootDuration": 230,
 	"recoil": 4,
 	"rotateSpeed": 4,
-	"reload": 60,
+	"reload": 100,
 	"shootSound": "shootMeltdown",
 	"loopSound": "loopSmelter",
 	"consumes": {
