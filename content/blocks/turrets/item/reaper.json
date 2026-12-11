@@ -13,7 +13,7 @@
 	"health": 320,
 	"reload": 19,
 	"size": 1,
-	"range": 220,
+	"range": 190,
 	"rotateSpeed": 16,
 	"ammoPerShot": 1,
 	"maxAmmo": 30,
