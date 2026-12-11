@@ -1,23 +1,34 @@
-# OP Mod
+# Aphelion
 
 ![Logo](icon.png)
 
-It's a [Mindustry](https://mindustrygame.github.io) mod.
+A [Mindustry](https://mindustrygame.github.io) mod for **Serpulo**, and the successor and rework to *OP Things* (1.x).
 
-~~That Means Oh Phuck Mod, because yes~~
+Aphelion adds blocks that sit just above their vanilla counterparts: more capable, but never a replacement for the next tier. The goal is a progression that feels like a natural extension of the campaign, not a shortcut through it.
 
-This mod add new stupid blocks or upgraded(_~~sometimes op~~_) version of vanilla blocks. This doesn't means it's a hack.
+> **Status:** WIP 2.0.0 (`2.0-dev` branch). Values, names and the research tree may change between versions.
 
-## CAUTION
+## Branches
 
-This mod contains:
+| Branch | Description |
+| --- | --- |
+| `2.0-dev` | Aphelion 2.0 (development) |
+| `1.x` | OP Things 1.x (legacy, maintenance only) |
 
-- Bad Sprites, many copys[(of source code)](https://github.com/Anuken/Mindustry/blob/master/core/assets-raw/sprites/).
-- Bad english.
-- Bad ideas.
-- What do you want playing this?
+## Languages
 
-### Changelog
+English and Brazilian Portuguese (`pt_BR`).
 
-Actual version: **1.2.8**\
-See that [here](CHANGELOG.md)
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md).
+
+## Credits
+
+Some sprites are edited from [Mindustry](https://github.com/Anuken/Mindustry/tree/master/core/assets-raw/sprites) (GPL-3.0).
+
+---
+
+# Aphelion (PT-BR)
+
+Mod de **Serpulo** para Mindustry e sucessor do *OP Things* (1.x). Adiciona blocos que ficam um pouco acima dos equivalentes vanilla, sem substituir o próximo tier. Em desenvolvimento: valores, nomes e a árvore de pesquisa ainda podem mudar.

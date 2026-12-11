@@ -4,7 +4,7 @@
 	"description": "Fires a sustained ruby laser at ground targets. Requires power and liquid ruby.",
 	"category": "turret",
 	"research": {
-		"parent": "death",
+		"parent": "reaper",
 		"objectives": ["liquid-ruby", "ruby"]
 	},
 	"targetAir": false,
