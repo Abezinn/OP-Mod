@@ -2,8 +2,8 @@
 	"name": "aphelion",
 	"displayName": "Aphelion",
 	"subtitle": "A new beginning...",
-	"author": "Abê",
-	"description": "A rework of OP Things focused on Serpulo. Adds upgraded drills, conveyors, crafters, turrets and a new ruby-based tech line, each one a step above its vanilla counterpart.\n\n[lightgray]Work in progress. Balance and research tree may change between versions.[]",
+	"author": "[#ed3b3b[]]Abê",
+	"description": "A rework of [#ddd901[]]OP Things[[]] focused on [#672b96[]]Serpulo[[]].\n\nAdds upgraded drills, conveyors, crafters, turrets and a new ruby-based tech line, each one a step above its vanilla counterpart.\n\n[#a8a8a8[]]Work in progress. Balance and research tree may change between versions.[]",
 	"minGameVersion": "159",
 	"version": "2.0.0",
 	"repo": "Abezinn/OP-Mod"
